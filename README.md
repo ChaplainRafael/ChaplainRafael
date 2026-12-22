@@ -2,7 +2,7 @@
 <!-- COGITATOR INTERFACE // CHAPLAINRAFAEL -->
 
 <p align="center">
-  <img src="./assets/cogitator-header.gif" width="100%" alt="ChaplainRafael — rotating cogitator interface" />
+  <img src="./3. assets/cogitator-header.gif" width="100%" alt="ChaplainRafael — rotating cogitator interface" />
 </p>
 
 <p align="center">
