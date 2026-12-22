@@ -228,7 +228,7 @@ I build web applications and developer tools, with a focus on understanding syst
 <p align="center">
   <img src="https://img.shields.io/badge/TRANSMISSION-COMPLETE-164B27?style=for-the-badge" />
   <br /><br />
-  <strong>BUILD SYSTEMS. UNDERSTAND THEM. IMPROVE THEM.</strong>
+  <strong>PRAISE THE OMNISSIAH.</strong>
   <br />
   <sub>+++ END OF TRANSMISSION +++</sub>
 </p>
