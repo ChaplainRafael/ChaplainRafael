@@ -2,7 +2,7 @@
 <!-- COGITATOR INTERFACE // CHAPLAINRAFAEL -->
 
 <p align="center">
-  <img src="./3. assets/cogitator-header.gif" width="100%" alt="ChaplainRafael Cogitator Interface" />
+  <img src="./3. assets/cogitator-header.gif" width="100%" alt="ChaplainRafael Cogitator Interface" autoplay=true />
 </p>
 
 <p align="center">
@@ -28,28 +28,45 @@
   <img src="https://img.shields.io/badge/01-PERSONNEL%20RECORD-164B27?style=for-the-badge" />
 </p>
 
+
 <table>
-<tr>
-<td width="35%"><b>DESIGNATION</b></td>
-<td>CHAPLAINRAFAEL</td>
-</tr>
-<tr>
-<td><b>SPECIALIZATION</b></td>
-<td>WEB DEVELOPMENT</td>
-</tr>
-<tr>
-<td><b>PRIMARY STACK</b></td>
-<td>JAVASCRIPT / TYPESCRIPT</td>
-</tr>
-<tr>
-<td><b>OPERATING MODE</b></td>
-<td>CONTINUOUS IMPROVEMENT</td>
-</tr>
-<tr>
-<td><b>PORTFOLIO</b></td>
-<td><a href="https://aeport.netlify.app">AEPORT.NETLIFY.APP</a></td>
-</tr>
+  <tr>
+    <td colspan="2">
+      <strong>◈ PERSONNEL IDENTIFICATION // AUTHORIZED</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="35%">
+      <img src="https://img.shields.io/badge/DESIGNATION-0B2915?style=flat-square&labelColor=163D22" />
+    </td>
+    <td><strong>CHAPLAINRAFAEL</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/SPECIALIZATION-0B2915?style=flat-square&labelColor=163D22" />
+    </td>
+    <td>WEB DEVELOPMENT</td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/PRIMARY_STACK-0B2915?style=flat-square&labelColor=163D22" />
+    </td>
+    <td>JAVASCRIPT / TYPESCRIPT</td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/OPERATING_MODE-0B2915?style=flat-square&labelColor=163D22" />
+    </td>
+    <td>CONTINUOUS IMPROVEMENT</td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/PORTFOLIO-0B2915?style=flat-square&labelColor=163D22" />
+    </td>
+    <td><a href="https://aeport.netlify.app">ACCESS EXTERNAL RECORD ↗</a></td>
+  </tr>
 </table>
+
 
 I build web applications and developer tools, with a focus on understanding systems, writing maintainable software, and improving through engineering fundamentals.
 
@@ -119,32 +136,59 @@ I build web applications and developer tools, with a focus on understanding syst
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,postgres,html,css,tailwind,jest,git,github,vscode,docker&theme=dark&perline=8" alt="Technical stack" />
 </p>
 
+
 <table>
-<tr>
-<td width="25%"><b>LANGUAGES</b></td>
-<td>JavaScript · TypeScript</td>
-</tr>
-<tr>
-<td><b>FRONTEND</b></td>
-<td>React · Next.js · HTML · CSS · Tailwind CSS</td>
-</tr>
-<tr>
-<td><b>BACKEND</b></td>
-<td>Node.js · Express</td>
-</tr>
-<tr>
-<td><b>DATABASES</b></td>
-<td>MongoDB · PostgreSQL</td>
-</tr>
-<tr>
-<td><b>QUALITY CONTROL</b></td>
-<td>Jest · Supertest</td>
-</tr>
-<tr>
-<td><b>DEVELOPMENT TOOLS</b></td>
-<td>Git · GitHub · VS Code</td>
-</tr>
+  <tr>
+    <td colspan="2"><strong>◈ SYSTEM COMPONENTS // INSTALLED TECHNOLOGIES</strong></td>
+  </tr>
+  <tr>
+    <td width="28%">
+      <strong>01 / LANGUAGES</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/JavaScript-161B16?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/TypeScript-161B16?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>02 / FRONTEND</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-161B16?style=for-the-badge&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Next.js-161B16?style=for-the-badge&logo=next.js&logoColor=FFFFFF" />
+      <img src="https://img.shields.io/badge/Tailwind-161B16?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>03 / BACKEND</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-161B16?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+      <img src="https://img.shields.io/badge/Express-161B16?style=for-the-badge&logo=express&logoColor=FFFFFF" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>04 / DATABASE</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/MongoDB-161B16?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+      <img src="https://img.shields.io/badge/PostgreSQL-161B16?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>05 / QUALITY CONTROL</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Jest-161B16?style=for-the-badge&logo=jest&logoColor=C21325" />
+      <img src="https://img.shields.io/badge/Supertest-161B16?style=for-the-badge" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>06 / TOOLING</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-161B16?style=for-the-badge&logo=git&logoColor=F05032" />
+      <img src="https://img.shields.io/badge/GitHub-161B16?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+      <img src="https://img.shields.io/badge/VS_Code-161B16?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+    </td>
+  </tr>
 </table>
+
 
 ---
 
